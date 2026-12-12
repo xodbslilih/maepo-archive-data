@@ -1,0 +1,21 @@
+{
+  "categories": [
+    "Landscape",
+    "Portrait",
+    "Monochrome",
+    "Street"
+  ],
+  "photos": [
+    {
+      "id": "photo-1797072494671",
+      "url": "https://raw.githubusercontent.com/xodbslilih/maepo-archive-data/main/images/1797072491262_woy3vzb.jpg",
+      "storagePath": "images/1797072491262_woy3vzb.jpg",
+      "title": "test",
+      "date": "2026-12-12",
+      "camera": "test",
+      "category": "Landscape",
+      "description": "작품 설명이 없습니다."
+    }
+  ],
+  "updatedAt": "2026-12-12T10:48:14.671Z"
+}
