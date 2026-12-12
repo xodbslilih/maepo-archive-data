@@ -7,6 +7,16 @@
   ],
   "photos": [
     {
+      "id": "photo-1797075671094",
+      "url": "https://raw.githubusercontent.com/xodbslilih/maepo-archive-data/main/images/1797075668474_o36p3d0.jpg",
+      "storagePath": "images/1797075668474_o36p3d0.jpg",
+      "title": "test2",
+      "date": "2026-12-12",
+      "camera": "test2",
+      "category": "Landscape",
+      "description": "작품 설명이 없습니다."
+    },
+    {
       "id": "photo-1797072494671",
       "url": "https://raw.githubusercontent.com/xodbslilih/maepo-archive-data/main/images/1797072491262_woy3vzb.jpg",
       "storagePath": "images/1797072491262_woy3vzb.jpg",
@@ -17,5 +27,5 @@
       "description": "작품 설명이 없습니다."
     }
   ],
-  "updatedAt": "2026-12-12T10:48:14.671Z"
+  "updatedAt": "2026-12-12T11:41:11.095Z"
 }
